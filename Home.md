@@ -31,8 +31,8 @@ Because of these properties, in bioinformatics, packages are often used as a mea
 
 In bioinformatics, researchers often use workflow engines to automate and organize their data analysis tasks. In this process, many different software packages and libraries are utilized to analyze the data. There are 2 key issues that arise in this operation that BioNix addresses:
 
-**Issue 1**: Data analysis tasks yield different results in different computing environments, resulting in irreproducible outcomes.
+**Issue 1**: Data analysis tasks yield different results in different computing environments, resulting in irreproducible outcomes.<br/>
 **Goal 1**: To ensure consistent results in different computing environments. b) To make it easy to roll back to different versions of a package
 
-**Issue 2**: Data analysis tasks yield different results when the software and/or their dependencies' versions vary. In addition, installing, updating and managing software packages and dependencies manually may lead to errors (e.g. outdated dependencies)
+**Issue 2**: Data analysis tasks yield different results when the software and/or their dependencies' versions vary. In addition, installing, updating and managing software packages and dependencies manually may lead to errors (e.g. outdated dependencies)<br/>
 **Goal 2**: To make it easy to manage and roll back to different versions of a workflow package.
