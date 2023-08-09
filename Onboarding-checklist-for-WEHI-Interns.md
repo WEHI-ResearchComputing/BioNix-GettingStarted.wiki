@@ -9,6 +9,6 @@ Below are a list of helpful BioNix resources and their recommended usage. They a
 | [BioNix-GettingStarted-Milton](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted-Milton) | As a guide to set up BioNix on Milton/Nectar |
 | [BioNix Nectar HelpDoc](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/blob/pooling-documentations/resources/BioNix_Nectar_HelpDoc.md)| A more comprehensive guide on setting up Nectar/setting up BioNix on Nectar |
 | [How Nix Builds](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/blob/pooling-documentations/resources/How_Nix_Builds.pdf) | To guide you on understanding the Nix workflow |
-| [BioNix Getting Started(https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted) | To understand how to wrap software tools in BioNix |
+| [BioNix Getting Started](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted) | To understand how to wrap software tools in BioNix |
 
 If you have gone through all these resources, have a look at the contents of this GettingStarted repo itself or the Teams channel file for more.
