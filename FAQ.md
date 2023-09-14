@@ -1,0 +1,1 @@
+Drop any frequently asked questions you have to yourself in this wiki, along with their answers! It would be of help to future interns who have the same questions.
